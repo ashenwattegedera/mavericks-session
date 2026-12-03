@@ -1,0 +1,21 @@
+[package]
+name = "mavericks-lock"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mavericks-lock"
+path = "src/main.rs"
+
+[dependencies]
+gtk4.workspace = true
+libadwaita.workspace = true
+gtk4-session-lock.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+mavericks-design.workspace = true
+mavericks-motion.workspace = true
+mavericks-config.workspace = true
+mavericks-ipc.workspace = true
+mavericks-auth = { path = "../mavericks-auth" }

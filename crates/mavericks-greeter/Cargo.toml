@@ -1,0 +1,21 @@
+[package]
+name = "mavericks-greeter"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "mavericks-greeter"
+path = "src/main.rs"
+
+[dependencies]
+gtk4.workspace = true
+libadwaita.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+mavericks-design.workspace = true
+mavericks-motion.workspace = true
+mavericks-config.workspace = true
+mavericks-ipc.workspace = true
+mavericks-auth = { path = "../mavericks-auth" }
+mavericks-session-broker = { path = "../mavericks-session-broker" }
