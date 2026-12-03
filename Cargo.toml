@@ -2,6 +2,7 @@
 resolver = "3"
 members = [
     "crates/mavericks-auth",
+    "crates/mavericks-session-broker",
 ]
 
 [workspace.package]
