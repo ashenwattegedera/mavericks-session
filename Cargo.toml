@@ -4,6 +4,7 @@ members = [
     "crates/mavericks-auth",
     "crates/mavericks-session-broker",
     "crates/mavericks-lock",
+    "crates/mavericks-greeter",
 ]
 
 [workspace.package]
