@@ -3,6 +3,7 @@ resolver = "3"
 members = [
     "crates/mavericks-auth",
     "crates/mavericks-session-broker",
+    "crates/mavericks-lock",
 ]
 
 [workspace.package]
@@ -11,6 +12,9 @@ edition = "2024"
 license = "MIT OR Apache-2.0"
 
 [workspace.dependencies]
+gtk4 = { version = "0.11", features = ["v4_12"] }
+libadwaita = { version = "0.9", features = ["v1_4"] }
+gtk4-session-lock = { version = "0.4", features = ["v1_2"] }
 libc = "0.2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
